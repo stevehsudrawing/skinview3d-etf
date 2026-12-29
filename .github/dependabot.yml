@@ -10,4 +10,11 @@ updates:
     schedule:
       interval: "weekly"
     allow:
-      - update-types: "version-update:semver-patch"
+      - dependency-name: "*"
+        update-types:
+          - "version-update:semver-patch"
+    ignore:
+      - dependency-name: "*"
+        update-types:
+          - "version-update:semver-minor"
+          - "version-update:semver-major"
